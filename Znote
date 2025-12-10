@@ -1,0 +1,23 @@
+Install nestjs
+==============
+$ npm i -g @nestjs/cli
+$ nest new project-name
+
+Start app nestjs
+================
+$ cd project-name
+$ npm run start
+$ npm run start -- -b swc => 20X more faster than default
+$ npm run start:dev => start in dev mode, watch mode auto reload
+
+# Lint and autofix with eslint
+$ npm run lint
+
+# Format with prettier
+$ npm run format
+
+Migartion database using prisma
+================================
+npx prisma migrate dev => menambahkan database dan field di table
+npx prisma migrate reset => menghapus database dan field di table
+
